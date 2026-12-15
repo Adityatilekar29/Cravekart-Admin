@@ -106,7 +106,7 @@ function Categories() {
           <div key={data._id || key} className="bg-white rounded-xl shadow-md border border-gray-200 hover:shadow-xl transition-shadow duration-300 overflow-hidden">
 
             {/* Image */}
-            <div className="relative h-40 bg-gray-100">
+            <div className="relative h-20 bg-gray-100">
               {data.image_url ? (
                 <img
                   src={IMG_URL + "/" + data.image_url}

@@ -24,7 +24,7 @@ function Login() {
   const { http } = AuthUser();
 
   const handleLogin = async (e) => {
-    
+
     e.preventDefault();
 
     console.log("EMAIL:", email);
