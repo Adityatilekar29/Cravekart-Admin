@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Package, Plus, X, Trash2, UploadCloud, Pencil, Eye } from "lucide-react";
 import axios from "axios";
 import AuthUser from "../Auth/AuthUser";
-import { IMG_URL } from "../Helper/url_helper";
+import { getImageUrl, IMG_URL } from "../Helper/url_helper";
 import ProductForm from "../Forms/ProductForm";
 import ProductsDetailsModal from "../components/ProductsDetailsModal";
 function Products() {
@@ -130,8 +130,8 @@ function Products() {
                                     {/* Product Image */}
                                     <td className="p-4 text-center">
                                         <img
-                                            src={IMG_URL + p.main_image}
-                                            alt={IMG_URL + p.main_image}
+                                            src={getImageUrl(p.main_image || p.image)}
+                                            alt={p.foodName || "Product"}
                                             className="w-14 h-14 rounded-lg object-cover mx-auto"
                                         />
                                     </td>
