@@ -228,7 +228,7 @@ function Reviews() {
                             {r.image && (
                                 <div className="mb-4 relative group/image">
                                     <img
-                                        src={IMG_URL + "/" + r.image}
+                                        src={ r.image}
                                         alt={r.title}
                                         className="w-full h-48 object-cover rounded-xl border border-gray-200"
                                     />

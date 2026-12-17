@@ -100,7 +100,7 @@ function Chefs() {
                 <div className="w-16 h-16 rounded-full overflow-hidden bg-orange-100 flex items-center justify-center shrink-0">
                   {chef.profile_image ? (
                     <img
-                      src={IMG_URL + "/" + chef.profile_image}
+                      src={ chef.profile_image}
                       alt={chef.first_name}
                       className="w-full h-full object-cover"
                     />

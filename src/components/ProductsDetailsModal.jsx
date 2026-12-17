@@ -13,7 +13,7 @@ const ProductsDetailsModal = ({ selectedProduct, setSelectedProduct }) => {
                     <div className="flex items-center gap-2.5">
                         <div className="w-10 h-10 rounded-full overflow-hidden">
                             <img
-                                src={IMG_URL + "/" + selectedProduct.image}
+                                src={ selectedProduct.image}
                                 alt={selectedProduct.foodName}
                                 className="w-full h-full object-cover"
                             />
@@ -39,7 +39,7 @@ const ProductsDetailsModal = ({ selectedProduct, setSelectedProduct }) => {
                         <div className="flex mx-auto md:mx-0">
                             <div className="w-32 h-32 md:w-40 md:h-40 rounded-xl overflow-hidden shadow-md bg-gray-50 flex items-center justify-center">
                                 <img
-                                    src={IMG_URL + "/" + selectedProduct.main_image}
+                                    src={ selectedProduct.main_image}
                                     alt={selectedProduct.foodName}
                                     className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
                                 />
